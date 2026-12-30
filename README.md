@@ -77,7 +77,7 @@ External data in the program: GEBCO 2026 Grid for bathymetry (public domain), Co
 
 Credit
 ------
-Source criticism, research and the design of the experiments: Park Jong-paung (Park JP).
+Source criticism, research and the design of the experiments: Park Jong Paung (Park JP).
 
 Calculation and document drafting were assisted by AI, as the report states.
 
@@ -89,11 +89,11 @@ As stated in section 12 of the reports.
 - The reports and the experimental data are released under Creative Commons Attribution 4.0 International (CC BY 4.0). Credit the source and the edition number, and you may copy, distribute, adapt and use them commercially.
 - The academic program code and the analysis scripts are released under the MIT License.
 - The external data listed above keep their own terms.
-- Any part of the program not covered by those two licences remains all rights reserved by Park Jong-paung.
+- Any part of the program not covered by those two licences remains all rights reserved by Park Jong Paung.
 
 
 How to cite
 -----------
-Park, Jong-paung (2026). Naval battle simulation academic report v57.8: Okpo, Dangpo, Busanpo, Hansan, Myeongnyang, Noryang. Program fingerprint 5310996a, 2026-12-29.
+Park, Jong Paung (2026). Naval battle simulation academic report v57.8: Okpo, Dangpo, Busanpo, Hansan, Myeongnyang, Noryang. Program fingerprint 5310996a, 2026-12-29.
 
 No DOI has been assigned yet, so cite the edition number together with the program fingerprint.
