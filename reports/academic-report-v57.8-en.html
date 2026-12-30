@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Naval Battle Simulation, Academic Report v57.8: Okpo, Dangpo, Busanpo, Hansan, Myeongnyang, Noryang</title>
-<meta name="author" content="박종평 (Park Jong-pyeong)">
+<meta name="author" content="박종평 (Park Jong Paung)">
 <meta name="citation_title" content="Naval Battle Simulation, Academic Report v57.8: Okpo, Dangpo, Busanpo, Hansan, Myeongnyang, Noryang">
-<meta name="citation_author" content="Park, Jong-pyeong">
+<meta name="citation_author" content="Park, Jong Paung">
 <meta name="citation_publication_date" content="2026/12/27">
 <meta name="citation_language" content="en">
 <style>
@@ -43,7 +43,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <body>
 <main>
 <h1>Naval Battle Simulation, Academic Report v57.8: Okpo, Dangpo, Busanpo, Hansan, Myeongnyang, Noryang</h1>
-<p class="meta">Version v57.8 · program fingerprint 5310996a · 2026-12-29 · Historical sources and research lead: Park Jong-pyeong (박종평) · Computation and drafting assisted by AI.</p>
+<p class="meta">Version v57.8 · program fingerprint 5310996a · 2026-12-29 · Historical sources and research lead: Park Jong Paung (박종평) · Computation and drafting assisted by AI.</p>
 <div class="box small">
 <p>
 <span class="key">Provenance.</span> Academic program fingerprint 5310996a (the same as the stamp at the bottom of the program screen), feedback repeated-run engine fingerprint 4e20c474 (<code>재현자료/v56/engine/t61c.html</code>; results of the previous edition 76610c29, <code>재현자료/engine/run_A.html</code>. The program fingerprint differs from the experiment engine fingerprint because the new posterior table (MC_POST2) and the default coefficients derived from it (MC_K) were put into the program; a function-by-function hash comparison shows that all calculation functions are identical), report generators <code>report/num.py</code> and <code>report/rep.py</code>, number registry <code>report/N.json</code>. SHA-256 hashes of all input and result files are in <code>SHA256SUMS.txt</code>.</p>
@@ -109,7 +109,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <p>
 <span class="key">Aims and method.</span> The two models of this simulation (Model A: ship-level fleet manoeuvre with loss feedback; Model B: an accessibility map of the sea) address six questions: the site, the distance that actually mattered, the Joseon navy's victory factors, the Japanese navy's causes of defeat, formation (crane wing and long snake), and the commander. In v56.0 the loss coefficients were recalibrated with an engine that feeds losses back into ship manoeuvre, the decision rules were preregistered, and the paired experiments were run anew (Myeongnyang 80 × 13 conditions, Hansan 80 × 12, Noryang 60 × 7).</p>
 <p>
-<span class="key">(1) Site.</span> Neither the loss records (Model A) nor reach times (Model B) separate the sites. Weighing the location clues in the sources on the engine's coastline and currents narrows the sea area but does not fix a point. At Myeongnyang the area north-west of the narrows scores highest (34.5732°N 126.3035°E) and the 90% region is 8.0 km². Adding the single line, whose basis is unclear, would cut it to 0.99 km², but we do not use that as the main result. At Hansan, taking the 2019 study by Park Jong-pyeong as the basis narrows the area to 5.8 km² in the western channel between Mireukdo and Hansando. Without that reading the 90% region widens to 29.1 km² and west and east are not separated. The first battle area at Noryang (phase 1) is narrowed to about 11.2 km². Phase 2 (Gwaneumpo) is not separated. In the synthetic test the 90% region held the truth in 91% of cases at Hansan, 90% at Myeongnyang and 86% in phase 1 at Noryang (section 6.1.3).</p>
+<span class="key">(1) Site.</span> Neither the loss records (Model A) nor reach times (Model B) separate the sites. Weighing the location clues in the sources on the engine's coastline and currents narrows the sea area but does not fix a point. At Myeongnyang the area north-west of the narrows scores highest (34.5732°N 126.3035°E) and the 90% region is 8.0 km². Adding the single line, whose basis is unclear, would cut it to 0.99 km², but we do not use that as the main result. At Hansan, taking the 2019 study by Park Jong Paung as the basis narrows the area to 5.8 km² in the western channel between Mireukdo and Hansando. Without that reading the 90% region widens to 29.1 km² and west and east are not separated. The first battle area at Noryang (phase 1) is narrowed to about 11.2 km². Phase 2 (Gwaneumpo) is not separated. In the synthetic test the 90% region held the truth in 91% of cases at Hansan, 90% at Myeongnyang and 86% in phase 1 at Noryang (section 6.1.3).</p>
 <p>
 <span class="key">(2) Distance.</span> In Model A the fire that caused losses happened mostly within 200 m in all three battles (61%–67% of sinkings), and 27%–37% of sinkings were within 100 bo (about 124 m). Sinkings beyond 500 m were only 3.4%–8.2%. In Model B, too, a longer firing distance gains only a few minutes. Taken together, the distance at which the Joseon navy actually inflicted losses was mainly within 200 m. The model's hit-probability formula allows hits beyond 100 bo, so these shares do not test the records that take 100 bo as the distance at which battle begins. The result is conditional on the program's distance-dependent hit-probability formula (§3.2) and the assumed range of maximum firing distance. The shares of guns and close combat are not interpreted because kr and kb are not identified (§4.2).</p>
 <p>
@@ -192,7 +192,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 </tbody>
 </table>
 <h2 id="s2">1. Research aim and questions</h2>
-<p>Park Jong-pyeong built the two models for the following six questions. Both Model A and Model B are used to answer the same questions.</p>
+<p>Park Jong Paung built the two models for the following six questions. Both Model A and Model B are used to answer the same questions.</p>
 <ol>
 <li>Estimating and checking the battle sites: at which site candidates are the scenes and losses in the sources reproduced together?</li>
 <li>The distance at which fighting actually had an effect: at what distance did the fire that produced the losses take place? Several records take 100 bo as the reference distance at which battle begins (section 2.1).</li>
@@ -203,16 +203,16 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 </ol>
 <p>The subjects are six battles: Okpo (1592), Dangpo (1592), Busanpo (1592), Hansan (1592), Myeongnyang (1597) and Noryang (1598). Loss calibration exists for Hansan, Myeongnyang and Noryang; the three raids are judged by source scenes only. Chapters 2–5 give the source reference values, the models, the preregistration, calibration and design, and the re-verification; chapter 6 gives the results by question. Chapter 7 gives the scene verdicts of the three raids. This report covers only the academic part of the program.</p>
 <p>
-<span class="key">What changed in this edition.</span> Edition v57.0 redoes the location estimate. Each source clue is entered in a ledger with its source and counter-reading (Appendix C). The rules were fixed first, and then the formula, recovery tests, robustness maps and locations by stage were made anew (section 6.1). The name of a joining condition at Myeongnyang was corrected and "together from the start" was added (section 6.6), and Model B was extended to candidate E. The program now has a location map that recomputes as clues are switched on and off, and a repeated-runs screen that shows denominators by scene class. If the maximum firing distance is set below the effective distance, the maximum is now kept. The loss model, its calibration and the results in sections 6.2–6.5 are those of v56.0.  Edition v57.8 estimates the Hansan location again on the basis of the study by Park Jong-pyeong (Weekly Kyunghyang 2019), compares it with four earlier proposed sites, and updates the state of checking of four sources (section 6.1.4, Appendix C). The results for Myeongnyang and Noryang and for Models A and B are those of v57.0. v56.0 fixes three weaknesses found in reviews of the previous edition (several AI analyses and the Arena experiment passed on by Park Jong-pyeong, and a third internal check). First, losses are fed back into ship manoeuvre (section 3.2). Second, the time step at Myeongnyang and Hansan was reduced from 5 s to 0.5 s (sections 3.1, 5.1). Third, the judgement criteria were registered before the runs (section 4.1). The calibration and reruns were therefore all redone, and the conclusions of this report rest on the new results only. The previous report (v55.0) was removed from the program.</p>
+<span class="key">What changed in this edition.</span> Edition v57.0 redoes the location estimate. Each source clue is entered in a ledger with its source and counter-reading (Appendix C). The rules were fixed first, and then the formula, recovery tests, robustness maps and locations by stage were made anew (section 6.1). The name of a joining condition at Myeongnyang was corrected and "together from the start" was added (section 6.6), and Model B was extended to candidate E. The program now has a location map that recomputes as clues are switched on and off, and a repeated-runs screen that shows denominators by scene class. If the maximum firing distance is set below the effective distance, the maximum is now kept. The loss model, its calibration and the results in sections 6.2–6.5 are those of v56.0.  Edition v57.8 estimates the Hansan location again on the basis of the study by Park Jong Paung (Weekly Kyunghyang 2019), compares it with four earlier proposed sites, and updates the state of checking of four sources (section 6.1.4, Appendix C). The results for Myeongnyang and Noryang and for Models A and B are those of v57.0. v56.0 fixes three weaknesses found in reviews of the previous edition (several AI analyses and the Arena experiment passed on by Park Jong Paung, and a third internal check). First, losses are fed back into ship manoeuvre (section 3.2). Second, the time step at Myeongnyang and Hansan was reduced from 5 s to 0.5 s (sections 3.1, 5.1). Third, the judgement criteria were registered before the runs (section 4.1). The calibration and reruns were therefore all redone, and the conclusions of this report rest on the new results only. The previous report (v55.0) was removed from the program.</p>
 <h2 id="s3">2. Reference values from the sources</h2>
-<p>All loss records are values established by Park Jong-pyeong and were not changed during the analysis. "Source" below is the source named by Park Jong-pyeong. Memorial titles, entry dates, editions and pages are not yet given in this report, so readers should treat these values as "inputs established and supplied by the author". The computations in this report do not verify them independently.</p>
+<p>All loss records are values established by Park Jong Paung and were not changed during the analysis. "Source" below is the source named by Park Jong Paung. Memorial titles, entry dates, editions and pages are not yet given in this report, so readers should treat these values as "inputs established and supplied by the author". The computations in this report do not verify them independently.</p>
 <table>
 <caption>Table 2. Reference values from the sources</caption>
 <thead>
 <tr>
 <th scope="col">Battle</th>
 <th scope="col">Record</th>
-<th scope="col">Source (established by Park Jong-pyeong)</th>
+<th scope="col">Source (established by Park Jong Paung)</th>
 <th scope="col">How the model uses it</th>
 </tr>
 </thead>
@@ -263,20 +263,20 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 </tbody>
 </table>
 <p>
-<span class="key">Approximate records.</span> Busanpo "100-odd ships" and Noryang "200-odd destroyed + 100-odd captured" are not exact counts but "somewhat more than" counts. Following Park Jong-pyeong's judgement, the default calibration uses the lower bound (Noryang 300) as a single value. The sensitivity to a wider upper bound was not recomputed with the feedback engine of this edition (chapter 8).</p>
+<span class="key">Approximate records.</span> Busanpo "100-odd ships" and Noryang "200-odd destroyed + 100-odd captured" are not exact counts but "somewhat more than" counts. Following Park Jong Paung's judgement, the default calibration uses the lower bound (Noryang 300) as a single value. The sensitivity to a wider upper bound was not recomputed with the feedback engine of this edition (chapter 8).</p>
 <p>
-<span class="key">Japanese ships at Noryang.</span> The default is 500. Park Jong-pyeong confirmed this as "all ships that came to Noryang" (source: what Park Jong-pyeong calls "other sources"; no bibliographic details given). Version II (300 ships) can also be selected in the program, but calibration and analysis used version I.</p>
+<span class="key">Japanese ships at Noryang.</span> The default is 500. Park Jong Paung confirmed this as "all ships that came to Noryang" (source: what Park Jong Paung calls "other sources"; no bibliographic details given). Version II (300 ships) can also be selected in the program, but calibration and analysis used version I.</p>
 <p>
-<span class="key">Japanese ships at Myeongnyang.</span> Version I has 133 ships and version II 130 (source: Yi Sun-sin, <i>Nanjung ilgi</i>, established by Park Jong-pyeong).</p>
+<span class="key">Japanese ships at Myeongnyang.</span> Version I has 133 ships and version II 130 (source: Yi Sun-sin, <i>Nanjung ilgi</i>, established by Park Jong Paung).</p>
 <p>
-<span class="key">Japanese column count.</span> No source can establish it (confirmed by Park Jong-pyeong). The program labels it "assumption (no source)", and the sensitivity to this assumption was not remeasured with the feedback engine of this edition (chapter 8).</p>
+<span class="key">Japanese column count.</span> No source can establish it (confirmed by Park Jong Paung). The program labels it "assumption (no source)", and the sensitivity to this assumption was not remeasured with the feedback engine of this edition (chapter 8).</p>
 <h3>2.1 Sources on firing distance</h3>
 <p>The sources on firing distance are of two different kinds and are not mixed.</p>
 <ul>
 <li>
-<span class="key">Distance reached when fired.</span> <i>Hwaposik eonhae</i> (Yi Seo, 1635, Jangseogak K3-311, in ju-cheok units): Cheonja chongtong great general arrow 900 bo, Jija chongtong general arrow 800 bo, Hyeonja chongtong chadae arrow 800 bo, chajung arrow 1,500 bo, piryeongmok arrow 1,000 bo, Daewangu stone 370 bo, Jungwangu stone 500 bo. These are not distances at which targets were hit in battle. The values above were checked by Park Jong-pyeong in the Jangseogak original.</li>
+<span class="key">Distance reached when fired.</span> <i>Hwaposik eonhae</i> (Yi Seo, 1635, Jangseogak K3-311, in ju-cheok units): Cheonja chongtong great general arrow 900 bo, Jija chongtong general arrow 800 bo, Hyeonja chongtong chadae arrow 800 bo, chajung arrow 1,500 bo, piryeongmok arrow 1,000 bo, Daewangu stone 370 bo, Jungwangu stone 500 bo. These are not distances at which targets were hit in battle. The values above were checked by Park Jong Paung in the Jangseogak original.</li>
 <li>
-<span class="key">Distance at which firing actually began.</span> <i>Jungjong sillok</i>, Jungjong 18 (1523), 6th month, 1st day, report of Jeolla naval commander Jeong Yun-gyeom: they chased Japanese ships to a distance of 100 bo and shot gun arrows, singijeon, long arrows and short arrows (National Institute of Korean History, Annals article kka_11806001_002). The original reads 「臣追及, 相距百步許」, and the exchange of fire begins at this distance. Park Jong-pyeong judges that several records take 100 bo as the standard distance for opening combat. <i>Singi bigyeol</i> (Han Hyo-sun, 1603, Kyujanggak 奎133): cannons are fired when the enemy comes within 100 bo. 100 bo is about 124 m in ju-cheok conversion.</li>
+<span class="key">Distance at which firing actually began.</span> <i>Jungjong sillok</i>, Jungjong 18 (1523), 6th month, 1st day, report of Jeolla naval commander Jeong Yun-gyeom: they chased Japanese ships to a distance of 100 bo and shot gun arrows, singijeon, long arrows and short arrows (National Institute of Korean History, Annals article kka_11806001_002). The original reads 「臣追及, 相距百步許」, and the exchange of fire begins at this distance. Park Jong Paung judges that several records take 100 bo as the standard distance for opening combat. <i>Singi bigyeol</i> (Han Hyo-sun, 1603, Kyujanggak 奎133): cannons are fired when the enemy comes within 100 bo. 100 bo is about 124 m in ju-cheok conversion.</li>
 </ul>
 <table>
 <caption>Table 3. Conversion with 1 bo = 6 ju-cheok and 1 ju-cheok ≈ 20.7 cm (1 bo ≈ 1.242 m). The length of the ju-cheok is an assumption; if it changes, the metre values change in the same proportion. None of these values is a hit distance or an effective distance.</caption>
@@ -316,8 +316,8 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 </tbody>
 </table>
 <p>The program's default maximum firing distance is 1,400 m on the basis of Joseon cannons, adjustable on screen between 37 and 1,400 m. The default effective cannon distance is 200 m. The hit-probability formula and these defaults (maximum 1,400 m, effective 200 m) are model settings, not source values.</p>
-<h3>2.2 Sources on Japanese muskets (checked by Park Jong-pyeong)</h3>
-<p>Japanese fire is computed separately on a musket basis (maximum 150 m, effective 50 m). These two values are model settings chosen within the range given in the literature below (total range 100–200 m, effective range in battle 50 m). Atakebune carried no cannons (established by Park Jong-pyeong; source: <i>Seonjo sillok</i>), so the Japanese cannon coefficient kg is fixed at 0. Sources: 舊參謀本部 編纂, 《日本の戦史 -朝鮮の役-》 (Tokuma Bunko, 1995), p. 327 (total range 100–200 m, effective range in battle 50 m); <i>Seonjo sillok</i>, Seonjo 26/1/7 (no more than three consecutive shots); Ryu Seong-ryong, 〈論報賊勢狀〉 (November 1592, "beyond 100 bo musket balls cannot reach us"); Jeong Tak, <i>Yongsa ilgi</i>, attachment to the entry of 1593/1/3 (Li Rusong: "Japanese balls do not reach one majang", 1 majang ≈ 400 m); Jeong Tak, <i>Yakpojip</i>, 〈與明儒胡煥〉 (they hooked ships with iron grapnels and shot guns and arrows). Park Jong-pyeong's interpretation: the Joseon navy seems to have fought the Japanese within at least 100 m.</p>
+<h3>2.2 Sources on Japanese muskets (checked by Park Jong Paung)</h3>
+<p>Japanese fire is computed separately on a musket basis (maximum 150 m, effective 50 m). These two values are model settings chosen within the range given in the literature below (total range 100–200 m, effective range in battle 50 m). Atakebune carried no cannons (established by Park Jong Paung; source: <i>Seonjo sillok</i>), so the Japanese cannon coefficient kg is fixed at 0. Sources: 舊參謀本部 編纂, 《日本の戦史 -朝鮮の役-》 (Tokuma Bunko, 1995), p. 327 (total range 100–200 m, effective range in battle 50 m); <i>Seonjo sillok</i>, Seonjo 26/1/7 (no more than three consecutive shots); Ryu Seong-ryong, 〈論報賊勢狀〉 (November 1592, "beyond 100 bo musket balls cannot reach us"); Jeong Tak, <i>Yongsa ilgi</i>, attachment to the entry of 1593/1/3 (Li Rusong: "Japanese balls do not reach one majang", 1 majang ≈ 400 m); Jeong Tak, <i>Yakpojip</i>, 〈與明儒胡煥〉 (they hooked ships with iron grapnels and shot guns and arrows). Park Jong Paung's interpretation: the Joseon navy seems to have fought the Japanese within at least 100 m.</p>
 <h2 id="s4">3. Model</h2>
 <h3>3.1 Model A: fleet manoeuvre model</h3>
 <p>The position and state of every ship are computed and recorded every 20 seconds. In this edition the time step is 0.5 s for Myeongnyang and Hansan and 5 s for Noryang. Up to the previous edition every battle used 5 s, which systematically over-counted short-distance fire at Myeongnyang and Hansan (section 5.1). To keep the computation fast, the 5-s step is used while every Japanese ship is more than 250 m from every Joseon ship, and the step above is used once they come closer. The look-ahead distance for avoiding the coast is fixed at its 5-s value, so the smaller step does not change how ships avoid the shore. The three raids (Okpo, Dangpo, Busanpo) use 5 s.</p>
@@ -527,7 +527,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <tr>
 <td>Input check</td>
 <td>Records and defaults</td>
-<td>Records and program defaults of all six battles agree with the values established by Park Jong-pyeong (not a verification of the sources themselves)</td>
+<td>Records and program defaults of all six battles agree with the values established by Park Jong Paung (not a verification of the sources themselves)</td>
 <td>Pass</td>
 </tr>
 <tr>
@@ -563,7 +563,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <tr>
 <td>Source verification</td>
 <td>Loss records and ship numbers</td>
-<td>Values established by Park Jong-pyeong used as inputs; bibliographic details (memorial titles, entry dates, pages) being completed</td>
+<td>Values established by Park Jong Paung used as inputs; bibliographic details (memorial titles, entry dates, pages) being completed</td>
 <td>Outside the scope of this report</td>
 </tr>
 </tbody>
@@ -804,7 +804,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <p>The sea in the map was divided into 60 m cells, and each cell was scored by how well it fits the source clues. At the start every sea cell was equally likely. Land, sea-route distances and currents are those of the program engine.</p>
 <p>The computation has four steps. (1) Draw one set of the uncertain values: the point distances were measured from, distance scales, the width of the li, formation radius, time of slack water and others. (2) Multiply the clues that come from the same text as one group, and divide so that the mean over sea cells is 1. (3) Give each group a reliability r and mix: G = r·S + (1 − r). The share 1 − r allows for the text being wrong. (4) Multiply the groups and average the product over 2,000 sets. The clues were not averaged one by one and then multiplied. That would drop the uncertainty the clues share and make the result look narrower than it is.</p>
 <p>
-<span class="key">Change from the previous edition.</span> Edition v56.1 put the single-line formation at Myeongnyang into the main result, with a 90% region of 1.13 km². Park Jong-pyeong has confirmed that this wording is not in Nanjung ilgi. It is in Yi Sik's petition for Yi Sun-sin, and its basis is unclear. This edition leaves it out of the main result and tests it separately. In its place we use the Nanjung ilgi entry for the 15th of the 9th month: he could not set his line with Myeongnyang at his back and moved to the sea off Usuyeong. The landing on Hansando is recorded in Imjin jangcho and is taken as fact. The distance from the fighting to the island is not recorded, so its scale was widened to 1–12 km.</p>
+<span class="key">Change from the previous edition.</span> Edition v56.1 put the single-line formation at Myeongnyang into the main result, with a 90% region of 1.13 km². Park Jong Paung has confirmed that this wording is not in Nanjung ilgi. It is in Yi Sik's petition for Yi Sun-sin, and its basis is unclear. This edition leaves it out of the main result and tests it separately. In its place we use the Nanjung ilgi entry for the 15th of the 9th month: he could not set his line with Myeongnyang at his back and moved to the sea off Usuyeong. The landing on Hansando is recorded in Imjin jangcho and is taken as fact. The distance from the fighting to the island is not recorded, so its scale was widened to 1–12 km.</p>
 <p>The clues, ranges, formula and verdict rules were fixed in a document and hashed before computing (<code>재현자료/v58/prereg/</code>). The results of the previous edition were already known when it was written, so it is not a blind preregistration. Computational details corrected afterwards are listed in section 9 of that document. The article reading at Hansan (H6) was added by the researcher's decision after the v57.0 result was known. Its rules were fixed in a third document before computing (<code>재현자료/v58/H/</code>).</p>
 <table>
 <caption>Table 10. Source clues used to estimate location. How each was read, the counter-reading and the state of checking are in Appendix C. Originals we could not check are marked as unchecked.</caption>
@@ -862,7 +862,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <tr>
 <td>H6</td>
 <td>Hansan</td>
-<td>Reading of Hwagukji and Wakizaka-ki in the study by Park Jong-pyeong (Weekly Kyunghyang no. 1352, November 2019)</td>
+<td>Reading of Hwagukji and Wakizaka-ki in the study by Park Jong Paung (Weekly Kyunghyang no. 1352, November 2019)</td>
 <td>The Hwagukji site lies between the line Tongyeong Concert Hall (Mireukdo)–Hwado–Jukdo and the line Dongnaesan (Mireukdo)–Dongseom. The Wakizaka-ki site lies south of that, down to the line Namsan (Mireukdo)–Muneopo (Hansando)</td>
 <td>Secondary, reading</td>
 <td>used</td>
@@ -1048,10 +1048,10 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 </tbody>
 </table>
 <p>
-<span class="key">Hansan.</span> This edition takes the study by Park Jong-pyeong (Weekly Kyunghyang no. 1352, 2019) as its basis. Hwagukji says that from Gyeonnaeryang they "fell back some twenty ri and reached the northern sea of Hansan" (遂退二十餘里 至閑山北洋), and Wakizaka-ki speaks of a chase of three ri. Reading the two together, the article places the battle in the western channel between Mireukdo and Hwado, Jukdo and Hansando. With this reading (H6) the 90% region is 5.8 km² and the highest-scoring cell is 34.8032°N 128.4636°E. The Hwagukji box on the article map holds 24% of the probability and the Wakizaka-ki box 33%. The two boxes partly overlap and together hold 50%. Most of the rest lies in the channel between their eastern edge and the coast of Hansando. The highest cell is not inside a box either: it lies about 0.45 km east of the Hwagukji box, just off the north-west coast of Hansando. Without the clue that reads "northern sea" as the direction north of Hansando (H2), this cell moves 0.4 km to the west.</p>
+<span class="key">Hansan.</span> This edition takes the study by Park Jong Paung (Weekly Kyunghyang no. 1352, 2019) as its basis. Hwagukji says that from Gyeonnaeryang they "fell back some twenty ri and reached the northern sea of Hansan" (遂退二十餘里 至閑山北洋), and Wakizaka-ki speaks of a chase of three ri. Reading the two together, the article places the battle in the western channel between Mireukdo and Hwado, Jukdo and Hansando. With this reading (H6) the 90% region is 5.8 km² and the highest-scoring cell is 34.8032°N 128.4636°E. The Hwagukji box on the article map holds 24% of the probability and the Wakizaka-ki box 33%. The two boxes partly overlap and together hold 50%. Most of the rest lies in the channel between their eastern edge and the coast of Hansando. The highest cell is not inside a box either: it lies about 0.45 km east of the Hwagukji box, just off the north-west coast of Hansando. Without the clue that reads "northern sea" as the direction north of Hansando (H2), this cell moves 0.4 km to the west.</p>
 <p>The four sites proposed earlier, as listed in the article, were compared on the same probabilities.</p>
 <table>
-<caption>Table 13. Earlier proposed sites as listed in the article (study by Park Jong-pyeong, Weekly Kyunghyang 2019). The numbers are ①–④ on the article map. The circles were transferred by fitting that map to the engine coastline.</caption>
+<caption>Table 13. Earlier proposed sites as listed in the article (study by Park Jong Paung, Weekly Kyunghyang 2019). The numbers are ①–④ on the article map. The circles were transferred by fitting that map to the engine coastline.</caption>
 <thead>
 <tr>
 <th scope="col">Site</th>
@@ -1414,7 +1414,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 </table>
 <p>If the encirclement at Hansan is computed alone, without the landing clue, the highest cell is the same and the 90% region only widens to 7.7 km². From that area to the coast of Hansando the sea route is about 1.0 km (5–95%: 0.2–2.7 km). This agrees with the dispatch, which says that some 400 men went up on Hansando.</p>
 <p>
-<span class="key">Synthesis.</span> Neither the loss records (Model A) nor reach times (Model B) separate the sites. Weighing the location clues in the sources on the engine's coastline and currents narrows the sea area but does not fix a point. At Myeongnyang the area north-west of the narrows scores highest (34.5732°N 126.3035°E) and the 90% region is 8.0 km². Adding the single line, whose basis is unclear, would cut it to 0.99 km², but we do not use that as the main result. At Hansan, taking the 2019 study by Park Jong-pyeong as the basis narrows the area to 5.8 km² in the western channel between Mireukdo and Hansando. Without that reading the 90% region widens to 29.1 km² and west and east are not separated. The first battle area at Noryang (phase 1) is narrowed to about 11.2 km². Phase 2 (Gwaneumpo) is not separated. In the synthetic test the 90% region held the truth in 91% of cases at Hansan, 90% at Myeongnyang and 86% in phase 1 at Noryang (section 6.1.3).</p>
+<span class="key">Synthesis.</span> Neither the loss records (Model A) nor reach times (Model B) separate the sites. Weighing the location clues in the sources on the engine's coastline and currents narrows the sea area but does not fix a point. At Myeongnyang the area north-west of the narrows scores highest (34.5732°N 126.3035°E) and the 90% region is 8.0 km². Adding the single line, whose basis is unclear, would cut it to 0.99 km², but we do not use that as the main result. At Hansan, taking the 2019 study by Park Jong Paung as the basis narrows the area to 5.8 km² in the western channel between Mireukdo and Hansando. Without that reading the 90% region widens to 29.1 km² and west and east are not separated. The first battle area at Noryang (phase 1) is narrowed to about 11.2 km². Phase 2 (Gwaneumpo) is not separated. In the synthetic test the 90% region held the truth in 91% of cases at Hansan, 90% at Myeongnyang and 86% in phase 1 at Noryang (section 6.1.3).</p>
 <h3>6.2 The distance that actually mattered in battle</h3>
 <table>
 <caption>Table 16. Distance at which sinkings occurred in the reference condition (Myeongnyang source condition, Hansan crane wing, Noryang reference). For each sinking the distances of the Joseon ships giving gun-loss intensity at that moment are averaged with the intensity as weight (section 3.2), and sinkings are weighted by their gun share. Shares are computed per run and averaged over runs; brackets give the 95% bootstrap interval over runs. The median is the median of the per-run medians.</caption>
@@ -2110,8 +2110,8 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <li>The prior range of the Noryang loss coefficient was widened during the run (400→600 draws, ×16). This follows the rule in preregistration ch. 3 and is reported in §4.2.</li>
 <li>The reading rule for factor-group importance (out-of-sample R² at least 0.3) was not in the preregistration (§6.3).</li>
 <li>Model B did not change in this edition. Loss feedback was added to Model A only.</li>
-<li>The location estimates rest on readings of the sources and on the present-day coastline. The Hansan result holds if the reading in the 2019 study by Park Jong-pyeong is accepted. That clue was added by the researcher's decision after the earlier result was known, so the result without it is given alongside (section 6.1.4).</li>
-<li>Park Jong-pyeong has checked the originals of Hwagukji, Wakizaka-ki, Imjin jangcho and Nanjung ilgi (2026-12-27). The original pages of the petition for Yi Sun-sin and of the Noryang sources have not been checked yet. Checking an original shows that the text says so. It does not show that Hwagukji, written in the 1760s, reported the events of 1592 correctly.</li>
+<li>The location estimates rest on readings of the sources and on the present-day coastline. The Hansan result holds if the reading in the 2019 study by Park Jong Paung is accepted. That clue was added by the researcher's decision after the earlier result was known, so the result without it is given alongside (section 6.1.4).</li>
+<li>Park Jong Paung has checked the originals of Hwagukji, Wakizaka-ki, Imjin jangcho and Nanjung ilgi (2026-12-27). The original pages of the petition for Yi Sun-sin and of the Noryang sources have not been checked yet. Checking an original shows that the text says so. It does not show that Hwagukji, written in the 1760s, reported the events of 1592 correctly.</li>
 <li>The ranges of the reliability r and of the distance scales are assumptions. With every r set to 1 the 90% regions shrink to 5.3 km² at Hansan and 4.9 km² at Myeongnyang.</li>
 <li>The form of the likelihoods was chosen for this study and no other form was tried. The synthetic tests used clues made with the same form, so they do not measure the error that would follow if the form is wrong.</li>
 <li>The Ming station coordinates and the division of Noryang into phases are program settings.</li>
@@ -2121,7 +2121,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <li>The raid loss schedules, the Myeongnyang event schedule and the capture shares at Hansan and Noryang replay source values; they are not evidence. Only emergent scenes and the loss calibration count as evidence.</li>
 <li>The Japanese column count, the hit-probability formula, the default firing distance, rowing fatigue and similar inputs are assumptions with no source. The impact-scatter values in the hit probability are also assumptions without a supporting source (the Vasa replica-gun scatter figure once cited in the program’s evidence table could not be checked against the original and was removed). Coastline and depth are modern data.</li>
 <li>This edition registered its judgement criteria before the runs (section 4.1). The scene list and scene classes, however, were made in earlier editions after the results were seen and were used as they were.</li>
-<li>Loss records, ship numbers and the absence of cannons on atakebune are inputs established and supplied by Park Jong-pyeong; their bibliographic details (memorial titles, entry dates, pages) are being completed. For approximate records (100-odd, 200-odd) the lower bound was used; the sensitivities to a range and to the Japanese column-count assumption were not recomputed in this edition.</li>
+<li>Loss records, ship numbers and the absence of cannons on atakebune are inputs established and supplied by Park Jong Paung; their bibliographic details (memorial titles, entry dates, pages) are being completed. For approximate records (100-odd, 200-odd) the lower bound was used; the sensitivities to a range and to the Japanese column-count assumption were not recomputed in this edition.</li>
 <li>Of the four coefficients, the records determine to some extent only the gun coefficient kc. km, kb and kr stay close to the prior range and are not interpreted (section 4.2).</li>
 <li>No posterior coverage check (SBC) was made for the feedback calibration of this edition.</li>
 <li>The kc prior range was narrowed by the 5-s results of the previous edition. Other kc values were not examined (section 4.2).</li>
@@ -2228,7 +2228,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 </tr>
 <tr>
 <td>3 Data evaluation</td>
-<td>Loss records and ship numbers (established by Park Jong-pyeong), modern coastline, current reconstruction</td>
+<td>Loss records and ship numbers (established by Park Jong Paung), modern coastline, current reconstruction</td>
 <td>Same terrain and currents</td>
 <td>Sections 2, 11, Appendix B</td>
 </tr>
@@ -2277,7 +2277,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <tbody>
 <tr>
 <td>Data pedigree</td>
-<td>Source name and whether established by Park Jong-pyeong for each source value; origin of coastline, depth and current data (sections 2, 11)</td>
+<td>Source name and whether established by Park Jong Paung for each source value; origin of coastline, depth and current data (sections 2, 11)</td>
 <td>Memorial titles, entry dates, pages</td>
 </tr>
 <tr>
@@ -2312,7 +2312,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 </tr>
 <tr>
 <td>Technical review</td>
-<td>Source review by Park Jong-pyeong, records of self re-verification and improvement</td>
+<td>Source review by Park Jong Paung, records of self re-verification and improvement</td>
 <td>External independent review</td>
 </tr>
 <tr>
@@ -2366,7 +2366,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 </tbody>
 </table>
 <h3>9.6 Interpretation rules set in advance and coverage by battle</h3>
-<p>The report of the Arena experiment passed on by Park Jong-pyeong (v37.9 academic edition, 2026-12-14) stated in advance how its results must not be read and named the battles its models do not cover. This version follows the same practice. The Arena numbers themselves were computed with an older engine (partial fingerprint 4062545c) and one seed, so they are not used as evidence in this report; the same kinds of test were recalculated with this version's engine (coastline sensitivity and paired site comparison in the table of section 5).</p>
+<p>The report of the Arena experiment passed on by Park Jong Paung (v37.9 academic edition, 2026-12-14) stated in advance how its results must not be read and named the battles its models do not cover. This version follows the same practice. The Arena numbers themselves were computed with an older engine (partial fingerprint 4062545c) and one seed, so they are not used as evidence in this report; the same kinds of test were recalculated with this version's engine (coastline sensitivity and paired site comparison in the table of section 5).</p>
 <ol>
 <li>Candidate sites and starting areas are inputs chosen by the researcher, not battlefields found by the model.</li>
 <li>A “reproduced” source pattern is a verdict inside the model. It is fitted to the sources used to choose the patterns, so it is not independent validation.</li>
@@ -2526,7 +2526,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <b>Done in this version, and still open.</b> Losses were fed back into ship manoeuvre, the time step at Myeongnyang and Hansan was reduced to 0.5 s, and the judgement criteria were preregistered before the calibration and reruns were all redone (chapters 3–6). Still open: source material for ship performance, independent reproduction by other researchers, and a 0.5-s test at Noryang. The public archive is set as GitHub, and the licences are given in section 12.</p>
 <h2 id="s11">10. Reproduction</h2>
 <p>
-<span class="key">How to cite.</span> Park, Jong-pyeong (2026). <i>Naval battle simulation academic report v57.8: Okpo, Dangpo, Busanpo, Hansan, Myeongnyang, Noryang</i>. Program fingerprint 5310996a, 2026-12-29. No DOI has been assigned yet, so cite the version number together with the program fingerprint. When citing a number, adding its key from Appendix A lets readers trace it to its source file.</p>
+<span class="key">How to cite.</span> Park, Jong Paung (2026). <i>Naval battle simulation academic report v57.8: Okpo, Dangpo, Busanpo, Hansan, Myeongnyang, Noryang</i>. Program fingerprint 5310996a, 2026-12-29. No DOI has been assigned yet, so cite the version number together with the program fingerprint. When citing a number, adding its key from Appendix A lets readers trace it to its source file.</p>
 <p>The <code>재현자료</code> (reproduction) folder distributed with this report contains the raw run results (jsonl), job lists (json), the runners (this edition <code>v56/engine/h56.js</code>, previous edition <code>h3.js</code>), the run engines, the analysis scripts, the number collection <code>N.json</code> and the generators <code>num.py</code> and <code>rep.py</code>. The procedure is in <code>재현자료/README_재현절차.md</code>. The stamp at the bottom of the program screen shows the version, engine fingerprint, parameter fingerprint and reproduction number, so on-screen results can also be reproduced under the same conditions. SHA-256 hashes of all files are in <code>SHA256SUMS.txt</code>. Computing environment: Node.js 22.23.5, Python 3.13.18, NumPy 2.5.3, Matplotlib 3.11.2, SciPy 1.18.1, pypdf 6.17.0, Chrome for Testing 158.0.8127.88, puppeteer-core 23.11.1. Figure fonts are NanumGothic (Korean) and IPA Gothic (Japanese).</p>
 <p>
 <span class="key">Random numbers and system specification.</span> The engine's random number generator is Mulberry32 (32-bit state, seed fixed per run); analysis random numbers come from NumPy default_rng (PCG64). The engine uses fixed time steps (0.5 s at Myeongnyang and Hansan, 5 s at Noryang and the raids; section 3.1); the order of processing within a step is given under "Process overview and scheduling" in the program's ODD panel. Computations ran in a Linux container with a 4-core Intel Xeon and about 16 GB of memory. One Model A run took on average 1.5 s (Okpo) to 12.7 s (Noryang) with four runs in parallel (120 runs each, mixing time steps of 10, 5 and 2.5 s).</p>
@@ -2551,7 +2551,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <p>Self-check totals are now <b>12 satisfied · 1 partial · 2 unsatisfied</b> (calibration–validation separation and independent validation data remain open).</p>
 <h2 id="s12">12. Copyright and sources</h2>
 <p>
-<b>Licence.</b> This report and the experimental data (the numbers, tables, figures and run records in the reproduction package) are released under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. Anyone may copy, distribute, adapt and use them commercially if they credit the source (Park Jong-pyeong, edition number). The academic program code and analysis scripts are released under the <a href="https://opensource.org/license/mit">MIT License</a>. Any part of the program not covered by those two licences remains all rights reserved by Park Jong-pyeong. The external data below follow their own original terms, not these licences. The copyright holder is Park Jong-pyeong. External data in the program: bathymetry GEBCO 2026 Grid (public domain, attribution), land elevation Copernicus DEM GLO-30 (notice required), coastline and place names from OpenStreetMap (ODbL 1.0) and Statistics Korea administrative boundaries, KHOA tidal-current forecasts for current validation (KOGL Type 1), and the NOAA solar calculation (public domain). The terms and attributions of each item, and what could not yet be confirmed (the original terms of the Statistics Korea boundaries, the GEBCO DOI, etc.), are in <code>문서/저작권_출처_점검.md</code>. Papers and sources are quoted for facts and numbers only, with citations.</p>
+<b>Licence.</b> This report and the experimental data (the numbers, tables, figures and run records in the reproduction package) are released under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. Anyone may copy, distribute, adapt and use them commercially if they credit the source (Park Jong Paung, edition number). The academic program code and analysis scripts are released under the <a href="https://opensource.org/license/mit">MIT License</a>. Any part of the program not covered by those two licences remains all rights reserved by Park Jong Paung. The external data below follow their own original terms, not these licences. The copyright holder is Park Jong Paung. External data in the program: bathymetry GEBCO 2026 Grid (public domain, attribution), land elevation Copernicus DEM GLO-30 (notice required), coastline and place names from OpenStreetMap (ODbL 1.0) and Statistics Korea administrative boundaries, KHOA tidal-current forecasts for current validation (KOGL Type 1), and the NOAA solar calculation (public domain). The terms and attributions of each item, and what could not yet be confirmed (the original terms of the Statistics Korea boundaries, the GEBCO DOI, etc.), are in <code>문서/저작권_출처_점검.md</code>. Papers and sources are quoted for facts and numbers only, with citations.</p>
 <h2 id="s13">Appendix A. Number source table</h2>
 <p>All 1182 numbers used in the text are listed. Paths are inside the reproduction folder (<code>an/</code>, <code>an/def/</code>, <code>D/</code>, <code>rv/</code>, <code>report/</code>). <code>num.py</code> reads the values from these files into <code>N.json</code>, and <code>rep.py</code> builds this report from those values only. No number was copied by hand. Location notes are in Korean, as in the files.</p>
 <table class="src">
@@ -14391,9 +14391,9 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <p>Numbers in brackets refer to the program's evidence table.</p>
 <ul>
 <li>
-<b>Myeongnyang.</b> Candidates A–E are approximate coordinates of map areas designated by Park Jong-pyeong, aligned on five reference points (Jindo Bridge, Byeokpajin, Yangdo, Nokjin-ri, Manggeumsan; position error about ±100–300 m). There are three views of the battle site (<i>Nanjung ilgi</i>, editor's note 405): ① near the narrowest point, ② the sea off Usuyeong, ③ between Yangdo and Nokjin (Je Jang-myeong; Lee Min-woong: Yangdo–Hakdong-ri). ① faces the objection that 3-knot ships could not fight in currents above 7 knots. The program uses areas A–E and keeps this debate as a reference only. "Usuyeong" on the map is the naval headquarters of the time (Seosang-ri, Haenam; Historic Site 535); the modern Usuyeong tourist site (Hakdong-ri) is about 2 km south [W33][W34].</li>
+<b>Myeongnyang.</b> Candidates A–E are approximate coordinates of map areas designated by Park Jong Paung, aligned on five reference points (Jindo Bridge, Byeokpajin, Yangdo, Nokjin-ri, Manggeumsan; position error about ±100–300 m). There are three views of the battle site (<i>Nanjung ilgi</i>, editor's note 405): ① near the narrowest point, ② the sea off Usuyeong, ③ between Yangdo and Nokjin (Je Jang-myeong; Lee Min-woong: Yangdo–Hakdong-ri). ① faces the objection that 3-knot ships could not fight in currents above 7 knots. The program uses areas A–E and keeps this debate as a reference only. "Usuyeong" on the map is the naval headquarters of the time (Seosang-ri, Haenam; Historic Site 535); the modern Usuyeong tourist site (Hakdong-ri) is about 2 km south [W33][W34].</li>
 <li>
-<b>Hansan.</b> Won Jung-geo's <i>Hwagukji</i> records the "north sea of Hansan" (between the Mireukdo–Hwado–Jukdo line and the Mireukdo–Dongseom line) and "20-odd ri" from Gyeonnaeryang; Yi Sun-sin's dispatch says "the open sea off Hansando" (analysis by Park Jong-pyeong, reported in Weekly Kyunghyang 2019 [W16]). Following the pursuit distance in the Japanese <i>Wakizaka-ki</i> (about 3 ri) places it further south. The program's candidates are W (sea SW of Hwado and NW of Hansando, assumed), N (south of Gyeonnaeryang, north of Hansando) and S (southern candidate). Park Jong-pyeong confirmed the article's conversion of the 20-odd ri (8–10 km by sea from Gyeonnaeryang) on 2026-12-26. This edition uses the reading in the article, the western channel in which the two lines lie, as a location clue, and compares the result with the four earlier proposed sites listed there (section 6.1.4).</li>
+<b>Hansan.</b> Won Jung-geo's <i>Hwagukji</i> records the "north sea of Hansan" (between the Mireukdo–Hwado–Jukdo line and the Mireukdo–Dongseom line) and "20-odd ri" from Gyeonnaeryang; Yi Sun-sin's dispatch says "the open sea off Hansando" (analysis by Park Jong Paung, reported in Weekly Kyunghyang 2019 [W16]). Following the pursuit distance in the Japanese <i>Wakizaka-ki</i> (about 3 ri) places it further south. The program's candidates are W (sea SW of Hwado and NW of Hansando, assumed), N (south of Gyeonnaeryang, north of Hansando) and S (southern candidate). Park Jong Paung confirmed the article's conversion of the 20-odd ri (8–10 km by sea from Gyeonnaeryang) on 2026-12-26. This edition uses the reading in the article, the western channel in which the two lines lie, as a location clue, and compares the result with the four earlier proposed sites listed there (section 6.1.4).</li>
 <li>
 <b>Noryang.</b> Candidates X (western exit of Noryang) and G (off Gwaneumpo). The Yi Sun-sin memorial site at Gwaneumpo (Irakasa) is at 34.91255N 127.85736E [W34]. The course of battle follows the <i>Encyclopedia of Korean Culture</i> "Noryang Battle" [W20] and the AKS Sillok Wiki "Noryang-jijeon" [W21]. Geumhodo was reclaimed for the Gwangyang steelworks (completed 1985), so it was removed from the coastline and restored as an island [W29]. The waiting positions of the Ming and Joseon fleets are program settings (assumptions).</li>
 <li>
@@ -14418,9 +14418,9 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <td>H1</td>
 <td>Won Jung-geo, Hwagukji (Compiled after the 1763–64 embassy, Secondary)</td>
 <td>Fell back some twenty ri from Gyeonnaeryang (遂退二十餘里)</td>
-<td>8–10 km by sea route from the Gyeonnaeryang narrows (analysis by Park Jong-pyeong, Weekly Kyunghyang 2019)</td>
+<td>8–10 km by sea route from the Gyeonnaeryang narrows (analysis by Park Jong Paung, Weekly Kyunghyang 2019)</td>
 <td>If one ri is read as 300–550 m the band widens to 6–16.5 km</td>
-<td>Original checked by Park Jong-pyeong (2026-12-27). The AI that ran the computation did not see it</td>
+<td>Original checked by Park Jong Paung (2026-12-27). The AI that ran the computation did not see it</td>
 </tr>
 <tr>
 <td>H2</td>
@@ -14428,7 +14428,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <td>Reached the northern sea of Hansan (至閑山北洋)</td>
 <td>Hansan Island lies to the south of that water</td>
 <td>"Northern sea" may loosely mean all the water north of the island</td>
-<td>Original checked by Park Jong-pyeong (2026-12-27). The AI that ran the computation did not see it</td>
+<td>Original checked by Park Jong Paung (2026-12-27). The AI that ran the computation did not see it</td>
 </tr>
 <tr>
 <td>H3</td>
@@ -14436,7 +14436,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <td>Some 400 Japanese abandoned ship and went up on Hansan Island</td>
 <td>The landing is taken as fact. The record gives no distance from the fighting, so the distance scale λ is drawn log-uniformly from 1–12 km</td>
 <td>The 400 may have landed after fleeing far from the battle. The encyclopedia says only "nearby land"</td>
-<td>Original checked by Park Jong-pyeong (2026-12-27). The AI that ran the computation did not see it</td>
+<td>Original checked by Park Jong Paung (2026-12-27). The AI that ran the computation did not see it</td>
 </tr>
 <tr>
 <td>H4</td>
@@ -14444,23 +14444,23 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <td>Gyeonnaeryang is narrow with many reefs, so the enemy was lured out to the open sea off Hansan Island and met with the crane-wing formation</td>
 <td>Wide water: about 0.8 or more of the area within 500–800 m is sea</td>
 <td>The size of the formation is not recorded; the radius is an assumption</td>
-<td>Original checked by Park Jong-pyeong (2026-12-27). The AI that ran the computation did not see it</td>
+<td>Original checked by Park Jong Paung (2026-12-27). The AI that ran the computation did not see it</td>
 </tr>
 <tr>
 <td>H5</td>
 <td>Wakizaka-ki (17th-century Japanese house record, Secondary)</td>
 <td>Chased for "about three ri"</td>
-<td>9–12 km by sea route from the narrows (one ri read as 36 chō; analysis by Park Jong-pyeong)</td>
+<td>9–12 km by sea route from the narrows (one ri read as 36 chō; analysis by Park Jong Paung)</td>
 <td>If one ri is read as 6 chō it is about 2 km, just outside Gyeonnaeryang</td>
-<td>Original checked by Park Jong-pyeong (2026-12-27). The AI that ran the computation did not see it</td>
+<td>Original checked by Park Jong Paung (2026-12-27). The AI that ran the computation did not see it</td>
 </tr>
 <tr>
 <td>H6</td>
-<td>Reading of Hwagukji and Wakizaka-ki in the study by Park Jong-pyeong (Weekly Kyunghyang no. 1352, November 2019) (2019, Secondary, reading)</td>
+<td>Reading of Hwagukji and Wakizaka-ki in the study by Park Jong Paung (Weekly Kyunghyang no. 1352, November 2019) (2019, Secondary, reading)</td>
 <td>The Hwagukji site lies between the line Tongyeong Concert Hall (Mireukdo)–Hwado–Jukdo and the line Dongnaesan (Mireukdo)–Dongseom. The Wakizaka-ki site lies south of that, down to the line Namsan (Mireukdo)–Muneopo (Hansando)</td>
 <td>Inside the western channel between Mireukdo and Hwado, Jukdo, Dongseom and Muneopo counts 1; outside, the weight falls with distance (σ 200–600 m). North–south distance is counted only in H1 and H5, not again here</td>
 <td>"Northern sea of Hansan" may have been a broad name that also covered the sea north and north-east of Hansando. What Won Jung-geo based his text on is not known (as the article says). Without this clue west and east are not separated</td>
-<td>Taken as the basis by decision of Park Jong-pyeong (2026-12-27). Coordinates were read off the article map after fitting it to the engine coastline</td>
+<td>Taken as the basis by decision of Park Jong Paung (2026-12-27). Coordinates were read off the article map after fitting it to the engine coastline</td>
 </tr>
 <tr>
 <td>M1</td>
@@ -14468,7 +14468,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <td>15th day, 9th month: a small fleet cannot take station with Myeongnyang at its back, so the fleet moved to the sea off Usuyeong</td>
 <td>exp(−d/λ) for the sea-route distance d from the anchorage (off Usuyeong) to the fighting, λ 0.5–3 km. The anchorage point itself is jittered by a standard deviation of 300 m</td>
 <td>They weighed anchor and went out to fight the next day, so the place of battle need not be the anchorage</td>
-<td>Original checked by Park Jong-pyeong (2026-12-27). The AI that ran the computation did not see it</td>
+<td>Original checked by Park Jong Paung (2026-12-27). The AI that ran the computation did not see it</td>
 </tr>
 <tr>
 <td>M2</td>
@@ -14476,7 +14476,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <td>15th day: not with Myeongnyang at the back; 16th day: enemy ships came through Myeongnyang towards the anchorage</td>
 <td>Water that is cut off from Byeokpajin when the Uldolmok narrows are closed (the north-west side) counts 1, the rest 0.05–0.30. The two entries say the same thing, so they are counted once</td>
 <td>If the enemy was stopped inside or just before the narrows, the south-eastern mouth is also possible</td>
-<td>Original checked by Park Jong-pyeong (2026-12-27). The AI that ran the computation did not see it</td>
+<td>Original checked by Park Jong Paung (2026-12-27). The AI that ran the computation did not see it</td>
 </tr>
 <tr>
 <td>M3</td>
@@ -14484,7 +14484,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <td>16th day: the flagship held its place without falling back</td>
 <td>Share of the 1–3 hours after slack water in which the current is slower than a rowing speed of 1.3–1.8 m/s</td>
 <td>At anchor a ship could hold its place in a stronger current</td>
-<td>Original checked by Park Jong-pyeong (2026-12-27). The AI that ran the computation did not see it. Currents are the engine’s computation</td>
+<td>Original checked by Park Jong Paung (2026-12-27). The AI that ran the computation did not see it. Currents are the engine’s computation</td>
 </tr>
 <tr>
 <td>M4</td>
@@ -14500,7 +14500,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <td>The channel was blocked with a single line of ships</td>
 <td>Channel width across the flow is less than 13 ships × 30–80 m, and the place is within 1 km of the route from Byeokpajin to Usuyeong</td>
 <td>Not in Nanjung ilgi; it is in Yi Sik’s petition. Its basis is unclear</td>
-<td>Confirmed by Park Jong-pyeong (2026-12-27). Page of the petition not checked</td>
+<td>Confirmed by Park Jong Paung (2026-12-27). Page of the petition not checked</td>
 </tr>
 <tr>
 <td>N1</td>
@@ -14534,16 +14534,16 @@ pre{white-space:pre-wrap;word-break:break-word;background:#f5f5f2;border:1px sol
 <li>Han Hyo-sun (韓孝純) (1603). <i>Singi bigyeol</i> (神器秘訣). Kyujanggak Institute for Korean Studies, Seoul National University, 奎133 (Gyu 133).</li>
 <li>
 <i>Jungjong sillok</i> (中宗實錄), vol. 48, Jungjong 18 (1523), 6th month, 1st day, report of Jeolla naval commander Jeong Yun-gyeom on the appearance of Japanese ships; National Institute of Korean History, Annals article kka_11806001_002.</li>
-<li>舊參謀本部 編纂 (1995). 《日本の戦史 -朝鮮の役-》. Tokuma Bunko. p. 327 (checked by Park Jong-pyeong).</li>
-<li>Yi Sun-sin, <i>Imjin jangcho</i> (壬辰狀草) (loss records of Okpo, Dangpo, Busanpo and Hansan, established by Park Jong-pyeong; memorial titles and pages not given).</li>
-<li>Yi Sun-sin, <i>Nanjung ilgi</i> (亂中日記) (Myeongnyang loss record and Japanese ship numbers, established by Park Jong-pyeong; dates and pages not given).</li>
+<li>舊參謀本部 編纂 (1995). 《日本の戦史 -朝鮮の役-》. Tokuma Bunko. p. 327 (checked by Park Jong Paung).</li>
+<li>Yi Sun-sin, <i>Imjin jangcho</i> (壬辰狀草) (loss records of Okpo, Dangpo, Busanpo and Hansan, established by Park Jong Paung; memorial titles and pages not given).</li>
+<li>Yi Sun-sin, <i>Nanjung ilgi</i> (亂中日記) (Myeongnyang loss record and Japanese ship numbers, established by Park Jong Paung; dates and pages not given).</li>
 <li>
-<i>Seonjo sillok</i> (宣祖實錄) (Noryang loss record, cannons on atakebune, established by Park Jong-pyeong; entry dates not given).</li>
+<i>Seonjo sillok</i> (宣祖實錄) (Noryang loss record, cannons on atakebune, established by Park Jong Paung; entry dates not given).</li>
 <li>
-<i>Seonjo sillok</i>, Seonjo 26/1/7 (checked by Park Jong-pyeong).</li>
-<li>Ryu Seong-ryong, 〈論報賊勢狀〉, November 1592 (checked by Park Jong-pyeong).</li>
-<li>Jeong Tak, <i>Yongsa ilgi</i>, attachment to the entry of 1593/1/3 (checked by Park Jong-pyeong).</li>
-<li>Jeong Tak, <i>Yakpojip</i>, 〈與明儒胡煥〉 (checked by Park Jong-pyeong).</li>
+<i>Seonjo sillok</i>, Seonjo 26/1/7 (checked by Park Jong Paung).</li>
+<li>Ryu Seong-ryong, 〈論報賊勢狀〉, November 1592 (checked by Park Jong Paung).</li>
+<li>Jeong Tak, <i>Yongsa ilgi</i>, attachment to the entry of 1593/1/3 (checked by Park Jong Paung).</li>
+<li>Jeong Tak, <i>Yakpojip</i>, 〈與明儒胡煥〉 (checked by Park Jong Paung).</li>
 <li>Park Jin-soon (2016). The Myeongnyang naval battle and utilization of ocean science. Journal of Yi Sun-sin Studies 26, 1–44 (in Korean).</li>
 <li>Kim Hyun-jong (2015). A study on the tidal current state of Myeongnyang Strait on the date of Myeongnyang sea battle, by orbital period of celestial body. Journal of Navigation and Port Research 39(3), 209–215 (in Korean).</li>
 <li>ACM SIGSIM PADS (2025). Reproducibility and artifact evaluation (ACM badges: Artifacts Available, Artifacts Evaluated – Functional and Reusable, Results Reproduced). <a href="https://sigsim.acm.org/conf/pads/2025/blog/artifact-evaluation">https://sigsim.acm.org/conf/pads/2025/blog/artifact-evaluation</a>
