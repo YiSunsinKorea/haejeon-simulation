@@ -96,7 +96,7 @@ How to cite
 -----------
 Park, Jong Paung (2026). Naval battle simulation academic report v57.8: Okpo, Dangpo, Busanpo, Hansan, Myeongnyang, Noryang. Program fingerprint 5310996a, 2026-12-29.
 
-The DOI is 10.5281/zenodo.25819712 (all versions: 10.5281/zenodo.25819711). Cite the edition number together with the program fingerprint and the DOI.
+The DOI is 10.5281/zenodo.25820207 (all versions: 10.5281/zenodo.25819711). Cite the edition number together with the program fingerprint and the DOI.
 
 
 ## 학술보고서 다운로드 / Download the academic reports / 学術報告書のダウンロード
