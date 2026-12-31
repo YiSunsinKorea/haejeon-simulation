@@ -97,3 +97,10 @@ v57.8, 학술 전용판, HTML 파일 하나, 한국어·영어·일본어
 박종평 (2026). 『해전 시뮬레이션 학술 보고서 v57.8: 옥포·당포·부산포·한산·명량·노량』. 프로그램 지문 5310996a, 2026-12-29.
 
 DOI는 10.5281/zenodo.25819712이다(전체 판 10.5281/zenodo.25819711). 판 번호와 프로그램 지문, DOI를 함께 적는다.
+
+
+## 학술보고서 다운로드 / Download the academic reports / 学術報告書のダウンロード
+
+- [한국어 학술보고서 다운로드 (academic-report-v57.8-ko.html)](https://raw.githubusercontent.com/YiSunsinKorea/haejeon-simulation/main/reports/academic-report-v57.8-ko.html)
+- [English academic report download (academic-report-v57.8-en.html)](https://raw.githubusercontent.com/YiSunsinKorea/haejeon-simulation/main/reports/academic-report-v57.8-en.html)
+- [日本語学術報告書ダウンロード (academic-report-v57.8-ja.html)](https://raw.githubusercontent.com/YiSunsinKorea/haejeon-simulation/main/reports/academic-report-v57.8-ja.html)
