@@ -97,3 +97,10 @@ v57.8、学術専用版、HTML ファイル 1 つ、韓国語・英語・日本�
 朴鍾平 (2026). 『海戦シミュレーション学術報告書 v57.8: 玉浦・唐浦・釜山浦・閑山・鳴梁・露梁』. プログラム指紋 5310996a, 2026-12-29.
 
 DOI は 10.5281/zenodo.25819712(全版 10.5281/zenodo.25819711)。版番号とプログラム指紋、DOI をともに記す。
+
+
+## 학술보고서 다운로드 / Download the academic reports / 学術報告書のダウンロード
+
+- [한국어 학술보고서 다운로드 (academic-report-v57.8-ko.html)](https://raw.githubusercontent.com/YiSunsinKorea/haejeon-simulation/main/reports/academic-report-v57.8-ko.html)
+- [English academic report download (academic-report-v57.8-en.html)](https://raw.githubusercontent.com/YiSunsinKorea/haejeon-simulation/main/reports/academic-report-v57.8-en.html)
+- [日本語学術報告書ダウンロード (academic-report-v57.8-ja.html)](https://raw.githubusercontent.com/YiSunsinKorea/haejeon-simulation/main/reports/academic-report-v57.8-ja.html)
